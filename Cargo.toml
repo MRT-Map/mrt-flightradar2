@@ -22,8 +22,6 @@ smol_str = "=0.3.7"
 serde = { version = "=1.0.229", features = ["derive"] }
 rand = "=0.10.4"
 
-windows-sys = "=0.61.2"
-
 [lints.rust]
 future_incompatible = "deny"
 
