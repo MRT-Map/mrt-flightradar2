@@ -1,4 +1,4 @@
-FROM rustlang/rust:nightly-slim@sha256:8c72d7c0c217fad1eb44af06383d54848dd86cc8555a093699e6f02951d9483f AS chef
+FROM rustlang/rust:nightly-slim@sha256:2bb7de1d45e3ace30159ed403b5c23431e967802fad01393b7361c3a390c8af0 AS chef
 WORKDIR /app
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 # renovate: datasource=deb depName=curl extractVersion=^(?<version>[^+]+)
